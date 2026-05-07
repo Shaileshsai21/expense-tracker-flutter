@@ -1,17 +1,35 @@
-# expense_tracker
+# 💰 Personal Finance Tracker App (Flutter)
 
-A new Flutter project.
+A modern **cross-platform expense tracking application** built using Flutter.  
+The app helps users track income, expenses, and view real-time financial balance with a clean **Google Pay-inspired UI**.
 
-## Getting Started
+---
 
-This project is a starting point for a Flutter application.
+## ✨ Features
 
-A few resources to get you started if this is your first Flutter project:
+- 📊 Add Income & Expenses
+- 💰 Real-time balance calculation
+- 🧾 Transaction history with swipe-to-delete
+- 🎨 Modern dark UI inspired by Google Pay / PhonePe
+- 📈 Animated balance updates
+- 🥧 Pie chart analytics (Income vs Expense)
+- 💾 Offline data storage using Hive database
+- ⚡ Smooth UI animations for better user experience
 
-- [Learn Flutter](https://docs.flutter.dev/get-started/learn-flutter)
-- [Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Flutter learning resources](https://docs.flutter.dev/reference/learning-resources)
+---
 
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+## 🛠️ Tech Stack
+
+- Flutter
+- Dart
+- Hive (Local Database)
+- Material Design
+- fl_chart (for analytics)
+
+---
+
+## 📱 App UI Preview
+
+> Add screenshots here (VERY IMPORTANT for GitHub)
+
+Example:
