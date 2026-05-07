@@ -28,8 +28,21 @@ The app helps users track income, expenses, and view real-time financial balance
 
 ---
 
-## 📱 App UI Preview
-
-> Add screenshots here (VERY IMPORTANT for GitHub)
-
 Example:
+Home Screen
+Analytics Screen
+Add Transaction Screen
+
+---
+
+## 🚀 How to Run
+
+```bash
+git clone https://github.com/your-username/expense-tracker-flutter.git
+
+cd expense-tracker-flutter
+
+flutter pub get
+
+flutter run
+
